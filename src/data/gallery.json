@@ -1,0 +1,18 @@
+[
+  {
+    "id": "garden-table",
+    "src": "/images/table.webp",
+    "alt": {
+      "en": "Wedding table in the garden",
+      "ar": "طاولة الزفاف في الحديقة"
+    }
+  },
+  {
+    "id": "olive-courtyard",
+    "src": "/images/venue.webp",
+    "alt": {
+      "en": "Olive garden courtyard",
+      "ar": "باحة حديقة الزيتون"
+    }
+  }
+]

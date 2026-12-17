@@ -1,0 +1,28 @@
+{
+  "heading": {
+    "en": "See you in the garden",
+    "ar": "نلقاكم في الحديقة"
+  },
+  "name": {
+    "en": "The Olive Garden",
+    "ar": "حديقة الزيتون"
+  },
+  "location": {
+    "en": "Lebanon",
+    "ar": "لبنان"
+  },
+  "description": {
+    "en": "A fictional garden venue surrounded by olive trees, stone archways and sweeping mountain views.",
+    "ar": "مكان خيالي تحيط به أشجار الزيتون والأقواس الحجرية والإطلالات الجبلية."
+  },
+  "image": {
+    "src": "/images/venue.webp",
+    "alt": {
+      "en": "Stone arches and cobalt doors in a Mediterranean garden",
+      "ar": "أقواس حجرية وأبواب زرقاء في حديقة متوسطية"
+    }
+  },
+  "mapsUrl": "",
+  "parking": null,
+  "accessibility": null
+}

@@ -1,0 +1,16 @@
+{
+  "primary": "#0942aa",
+  "secondary": "#ddecfa",
+  "accent": "#ffbf16",
+  "coral": "#b62a20",
+  "background": "#faf5e9",
+  "surface": "#f1eadb",
+  "text": "#102451",
+  "border": "#d2cabe",
+  "headingFont": "Georgia, \"Times New Roman\", serif",
+  "bodyFont": "\"Commissioner\", system-ui, sans-serif",
+  "arabicFont": "\"Readex Pro\", system-ui, sans-serif",
+  "contentWidth": "77rem",
+  "gutter": "clamp(1rem,4vw,4rem)",
+  "botanical": "/images/botanical.webp"
+}

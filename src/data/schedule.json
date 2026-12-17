@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ceremony",
+    "time": "17:00",
+    "title": {
+      "en": "Ceremony",
+      "ar": "المراسم"
+    },
+    "description": {
+      "en": "Under the olive trees",
+      "ar": "تحت أشجار الزيتون"
+    },
+    "icon": "rings",
+    "order": 1,
+    "visible": true
+  },
+  {
+    "id": "reception",
+    "time": "19:00",
+    "title": {
+      "en": "Reception",
+      "ar": "الاستقبال"
+    },
+    "description": {
+      "en": "Dinner, drinks and celebration",
+      "ar": "عشاء ومشروبات واحتفال"
+    },
+    "icon": "dinner",
+    "order": 2,
+    "visible": true
+  },
+  {
+    "id": "celebration",
+    "time": null,
+    "title": {
+      "en": "Music & dancing",
+      "ar": "الموسيقى والرقص"
+    },
+    "description": {
+      "en": "An evening in the garden",
+      "ar": "أمسية في الحديقة"
+    },
+    "icon": "music",
+    "order": 3,
+    "visible": true
+  }
+]

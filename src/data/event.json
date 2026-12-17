@@ -1,0 +1,75 @@
+{
+  "id": "lea-elias",
+  "initials": {
+    "en": "L & E",
+    "ar": "ل و إ"
+  },
+  "logo": null,
+  "name": {
+    "en": "Lea & Elias",
+    "ar": "ليا وإلياس"
+  },
+  "hosts": {
+    "en": "Lea & Elias",
+    "ar": "ليا وإلياس"
+  },
+  "type": {
+    "en": "Garden wedding",
+    "ar": "زفاف في الحديقة"
+  },
+  "heading": {
+    "en": "We’re getting married!",
+    "ar": "سنتزوّج!"
+  },
+  "message": {
+    "en": "Join us for a joyful evening in the garden.",
+    "ar": "شاركونا أمسية مليئة بالفرح في الحديقة."
+  },
+  "cta": {
+    "en": "Confirm attendance",
+    "ar": "أكّد حضورك"
+  },
+  "localDateTime": "2027-06-12T17:00",
+  "timezone": "Asia/Beirut",
+  "pastMessage": {
+    "en": "The celebration has begun.",
+    "ar": "بدأ الاحتفال."
+  },
+  "celebrationTitle": {
+    "en": "Our celebration",
+    "ar": "احتفالنا"
+  },
+  "celebrationIntro": {
+    "en": "A joyful garden celebration with the people we love most. Join us for a ceremony under the olive trees, followed by dinner, music, and dancing under the stars.",
+    "ar": "احتفال مبهج في الحديقة مع أحبّ الناس إلى قلوبنا. انضمّوا إلينا في مراسم تحت أشجار الزيتون، يليها العشاء والموسيقى والرقص تحت النجوم."
+  },
+  "rsvpIntro": {
+    "en": "Let us know if you’ll be joining our celebration!",
+    "ar": "أخبرونا إن كنتم ستشاركوننا الاحتفال!"
+  },
+  "closing": {
+    "en": "With love,",
+    "ar": "مع المحبّة،"
+  },
+  "personalPhoto": {
+    "src": "/images/couple.webp",
+    "alt": {
+      "en": "A fictional couple laughing in a sunlit garden",
+      "ar": "ثنائي خيالي يضحك في حديقة مشمسة"
+    }
+  },
+  "heroFallback": {
+    "src": "/images/venue.webp",
+    "alt": {
+      "en": "Sunny limestone courtyard in a garden",
+      "ar": "باحة حجرية مشمسة في حديقة"
+    }
+  },
+  "celebrationPhoto": {
+    "src": "/images/table.webp",
+    "alt": {
+      "en": "Garden reception tables with lemons and flowers",
+      "ar": "طاولات استقبال في الحديقة مع الليمون والزهور"
+    }
+  }
+}

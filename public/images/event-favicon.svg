@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>L&amp;E</title>
+  <rect width="64" height="64" rx="13" fill="#faf5e9"/>
+  <rect x="3" y="3" width="58" height="58" rx="10" fill="none" stroke="#0942aa" stroke-width="2"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="25" fill="#0942aa">L&amp;E</text>
+  <path d="M20 47q13-6 25-2" fill="none" stroke="#efac0b" stroke-width="3" stroke-linecap="round"/>
+</svg>
